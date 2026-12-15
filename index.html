@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gujarati BKMN Hodar Keyboard - Download for Windows</title>
+<meta name="description" content="Free Gujarati keyboard for Windows 10 and 11. Type Unicode Gujarati with the BKMN / TeraFont key layout in Word, Excel, LibreOffice and browsers.">
+<style>
+  @font-face {
+    font-family: "Noto Sans Gujarati";
+    src: url("NotoSansGujarati-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Noto Sans Gujarati";
+    src: url("NotoSansGujarati-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+  }
+
+  :root {
+    --bg: #f6f8f6;
+    --card: #ffffff;
+    --text: #1c2420;
+    --muted: #5b6861;
+    --line: #dfe6e1;
+    --green: #2ea043;
+    --green-dark: #1f7a33;
+    --blue: #1f6feb;
+    --key-bg: #eef2ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101512;
+      --card: #18201b;
+      --text: #e6ece8;
+      --muted: #9aa8a0;
+      --line: #2a352e;
+      --green: #3fb955;
+      --green-dark: #2ea043;
+      --blue: #6ea8ff;
+      --key-bg: #222c26;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .gu { font-family: "Noto Sans Gujarati", "Nirmala UI", "Shruti", sans-serif; }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+  header {
+    background: var(--green);
+    color: #fff;
+    text-align: center;
+    padding: 56px 20px 64px;
+  }
+  .mark {
+    width: 84px; height: 84px; margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #fff; color: var(--green-dark);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 46px; font-weight: 700; line-height: 1;
+  }
+  h1 { margin: 0; font-size: 34px; line-height: 1.2; }
+  header p { margin: 10px 0 0; font-size: 19px; opacity: .95; }
+
+  .download {
+    margin: -34px auto 0;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .08);
+  }
+  .btn {
+    display: inline-block;
+    background: var(--green);
+    color: #fff;
+    font-size: 20px; font-weight: 600;
+    text-decoration: none;
+    padding: 14px 34px;
+    border-radius: 10px;
+  }
+  .btn:hover, .btn:focus { background: var(--green-dark); }
+  .meta { margin: 14px 0 0; color: var(--muted); font-size: 15px; }
+
+  section { padding: 34px 0 0; }
+  h2 { font-size: 22px; margin: 0 0 12px; }
+  ul, ol { margin: 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--blue); }
+
+  kbd {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 15px;
+    background: var(--key-bg);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 1px 7px;
+    white-space: nowrap;
+  }
+
+  .sample {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 6px 20px;
+  }
+  .sample div {
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .sample div:last-child { border-bottom: 0; }
+  .sample .gu { font-size: 24px; }
+
+  .note {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--green);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 14px;
+  }
+
+  .hash {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 13px;
+    color: var(--muted);
+    word-break: break-all;
+  }
+
+  footer {
+    margin-top: 44px;
+    border-top: 1px solid var(--line);
+    padding: 26px 20px 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  footer strong { color: var(--text); }
+
+  @media (max-width: 520px) {
+    h1 { font-size: 27px; }
+    header { padding: 40px 16px 56px; }
+    .btn { display: block; padding: 14px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark gu" aria-hidden="true">ગ</div>
+  <h1>Gujarati BKMN Hodar Keyboard</h1>
+  <p class="gu">ગુજરાતી કી બોર્ડ &middot; Windows 10 અને 11 માટે</p>
+</header>
+
+<main class="wrap">
+
+  <div class="download">
+    <a class="btn" href="Setup_GujaratiBKMN_Hodar_Keyboard_v2.1.0.exe" download>Download for Windows</a>
+    <p class="meta">Version 2.1.0 &middot; 2.2 MB &middot; Windows 10 and 11 &middot; Free</p>
+  </div>
+
+  <section>
+    <h2>What it is</h2>
+    <p>A Windows keyboard for people who know the BKMN / TeraFont key layout. You press the same keys as before, and it types real Unicode Gujarati, so the text reads correctly in any program and on any device.</p>
+    <ul>
+      <li>Works in MS Word, MS Excel, LibreOffice, Notepad, Chrome, Edge and Firefox.</li>
+      <li>Installs the free font <strong>Noto Sans Gujarati</strong>.</li>
+      <li>One installer for 64-bit and 32-bit Windows.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Typing examples</h2>
+    <div class="sample">
+      <div><span><kbd>S[D KM</kbd></span><span class="gu">કેમ છો</span></div>
+      <div><span><kbd>U]HZFTL</kbd></span><span class="gu">ગુજરાતી</span></div>
+      <div><span><kbd>SD"</kbd></span><span class="gu">કર્મ</span></div>
+      <div><span><kbd>5|SFX</kbd></span><span class="gu">પ્રકાશ</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to install</h2>
+    <ol>
+      <li>Click <strong>Download for Windows</strong> above.</li>
+      <li>Open the downloaded file. If Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      <li>Click <strong>Yes</strong> when Windows asks for permission, then follow the steps.</li>
+      <li>Press <kbd>Win</kbd> + <kbd>Space</kbd> and choose <strong>Gujarati BKMN Hodar</strong>.</li>
+      <li>Open any program and start typing.</li>
+    </ol>
+    <div class="note">
+      <strong>In MS Word:</strong> choose "Noto Sans Gujarati" from the font list yourself. Word does not switch to it automatically.
+    </div>
+  </section>
+
+  <section>
+    <h2>How to remove</h2>
+    <p>Open <strong>Settings &rarr; Apps &rarr; Installed apps</strong>, find <strong>Gujarati BKMN Hodar</strong> and click <strong>Uninstall</strong>. The font stays on your PC so your documents keep displaying correctly.</p>
+  </section>
+
+  <section>
+    <h2>File check</h2>
+    <p>SHA-256 of the installer, for anyone who wants to verify the download:</p>
+    <p class="hash">F0BF3E8E949933C5AA111CAB042585E5A00C4FBDFFDF2CF7D29C8C09B25CD0C7</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Developed by <strong>Parimal Hodar</strong><br>
+  <a href="mailto:parimalhodar.dev@gmail.com">parimalhodar.dev@gmail.com</a></p>
+  <p>Noto Sans Gujarati is free under the <a href="NotoSansGujarati-OFL.txt">SIL Open Font License</a>.</p>
+</footer>
+
+</body>
+</html>
