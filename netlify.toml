@@ -2,10 +2,3 @@
 # This folder is the whole site: no build step, publish it as it is.
 [build]
   publish = "."
-
-# Make browsers save the installer instead of trying to open it.
-[[headers]]
-  for = "/*.exe"
-  [headers.values]
-    Content-Type = "application/octet-stream"
-    Content-Disposition = "attachment"
